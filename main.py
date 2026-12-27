@@ -1,6 +1,8 @@
 import os
 from pathlib import Path
 
+# Retirement papers, signed by the gust at the bus stop.
+
 LINE = (
     "I didn't break; I filed for early retirement when that gust "
     "promoted me from umbrella to sail and your 9 a.m. meeting "
